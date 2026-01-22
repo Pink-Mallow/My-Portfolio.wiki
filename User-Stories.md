@@ -2,7 +2,7 @@
 
 # User Stories
 
-To start, i have five simple user stories to begin with. Each User story is thought thoroughly on what i want to offer and what i can profit from it (based on the [niveau matrix](https://niveaumatrix.fdnd.nl/) criteria).
+To start, i have five simple user stories to begin with. Each User story is thought thoroughly on what i want to offer and how i can profit from it (based on the [niveau matrix](https://niveaumatrix.fdnd.nl/) criteria).
 
 
 As a user, I want to see a _gallery of cat images_ so that I <ins>can</ins> **browse** through different kinds of cats.    
